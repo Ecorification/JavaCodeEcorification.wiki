@@ -1,8 +1,7 @@
 This is a proof of concept for the ecorification of Java code. The Java code will be interlaced with the generated model code of an Ecore metamodel that was extracted from the original Java code. For the metamodel extraction an automated approach was developed (see the [EcoreMetamodelExtraction project](https://github.com/tsaglam/EcoreMetamodelExtraction) and its [wiki](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki)).
 
-This first implementation is **prototypical** and is opposed to the Ecore metamodel extraction **limited** to the ecorification of **few selected features**.
+**This first implementation is prototypical and is opposed to the Ecore metamodel extraction limited to the ecorification of few selected features.**
 
-![Depiction of the Ecorificaton](https://www.lucidchart.com/publicSegments/view/6f6a8865-25e0-4eda-8de5-5296904e292e/image.png)
 
 The prototypical ecorification of a Java project consists out of the following steps:
 
