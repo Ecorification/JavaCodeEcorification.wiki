@@ -1,13 +1,13 @@
-This is a proof of concept for the ecorification of Java code. The Java code will be interlaced with the generated model code of an Ecore metamodel that was extracted from the original Java code. For the metamodel extraction an automated approach was developed (see the [EcoreMetamodelExtraction project](https://github.com/tsaglam/EcoreMetamodelExtraction) and its [wiki](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki)).
+This is a proof of concept for the ecorification of Java code. The ecorification tries to decorate Java code with the functionality of model code generated from Ecore metamodels.
+
+The Java code will be interlaced with the generated model code of an Ecore metamodel that was extracted from the original Java code. For the metamodel extraction an automated approach was developed (see the [EcoreMetamodelExtraction project](https://github.com/tsaglam/EcoreMetamodelExtraction) and its [wiki](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki)).
 
 **This first implementation is prototypical and is opposed to the Ecore metamodel extraction limited to the ecorification of few selected features.**
 
 
 The prototypical ecorification of a Java project consists out of the following steps:
 
-* Extracting an Ecore metamodel from the project (using the [EcoreMetamodelExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction)).
-* Generating a GenModel for the Ecore metamodel.
-* generating model code of the Ecore metamodel with the help of the GenModel.
-* Adding the Xtend dependencies to the project (classpath entries, build properties and manifest entries).
-* Generating the wrapper classes that implement the Ecore interfaces and delegate to their implementations (model code).
-* Editing the original classes to let them inherit from their correlating wrapper classes.
+* Extracting an Ecore metamodel from the project (see [EcoreMetamodelExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction)).
+* Generating a GenModel for the Ecore metamodel using it to generate the model code (see [1. Ecore Model CodeGen](https://github.com/tsaglam/JavaCodeEcorification/wiki/1.-Ecore-Model-CodeGen)).
+* Generating the wrapper classes (see [2. Wrapper Generation](https://github.com/tsaglam/JavaCodeEcorification/wiki/2.-Wrapper-Generation))
+* Editing the inheritance of the original classes (see [3. Inheritance Manipulation](https://github.com/tsaglam/JavaCodeEcorification/wiki/3.-Inheritance-Manipulation)).
