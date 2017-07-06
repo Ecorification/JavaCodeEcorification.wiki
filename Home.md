@@ -1,3 +1,5 @@
+_The Ecorification of Java code was originally developed as a part of a bachelors' thesis. The thesis is accessible at [KITopen](https://publikationen.bibliothek.kit.edu/1000070341)._
+
 ## Ecorification of Java Code
 This is a proof of concept for the ecorification of Java code. The ecorification tries to decorate Java code with the functionality of model code generated from Ecore metamodels.
 The Java code will be interlaced with the generated model code of an Ecore metamodel that was extracted from the original Java code (see [0. Concept](https://github.com/tsaglam/JavaCodeEcorification/wiki/0.-Concept)).
