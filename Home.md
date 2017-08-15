@@ -14,6 +14,8 @@ The prototypical ecorification of a Java project consists out of the following s
 
 * Extracting an Ecore metamodel from the project (see [EcoreMetamodelExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction)).
 * Generating a GenModel for the Ecore metamodel using it to generate the model code (see [1. Ecore Model CodeGen](https://github.com/tsaglam/JavaCodeEcorification/wiki/1.-Ecore-Model-CodeGen)).
-* Generating the wrapper classes (see [2. Wrapper Generation](https://github.com/tsaglam/JavaCodeEcorification/wiki/2.-Wrapper-Generation))
+* Generating the wrapper classes and adding the necessary Xtend dependencies (see [2. Wrapper Generation](https://github.com/tsaglam/JavaCodeEcorification/wiki/2.-Wrapper-Generation))
+* Adapting the Ecore code to use the original Java types instead of the Ecore types.
 * Editing the inheritance of the original classes (see [3. Inheritance Manipulation](https://github.com/tsaglam/JavaCodeEcorification/wiki/3.-Inheritance-Manipulation)).
-* Encapsulating the fields of the original classes before removing them and their access methods.
+* Encapsulating the fields of the original classes before removing them and their access methods from the origin classes to replace them by their Ecore counterparts.
+* Moving the original Ecore factories and generating custom factories in their original place.
