@@ -8,7 +8,7 @@ For the extraction of Ecore metamodels from Java code, an automated approach was
 ### Prototypical Implementation
 **IMPORTANT: This first implementation is prototypical and is opposed to the Ecore metamodel extraction limited to the ecorification of few selected features.** 
 
-![Diagram of the Ecorification Workflow](https://www.lucidchart.com/publicSegments/view/cea52eec-2e9a-4483-9d1b-8a72d8ac953f/image.png)
+![Diagram of the Ecorification Workflow](https://www.lucidchart.com/publicSegments/view/d101d700-eeed-4370-9c8e-bfd24e2d7361/image.png)
 
 The prototypical ecorification of a Java project consists out of the following steps:
 
