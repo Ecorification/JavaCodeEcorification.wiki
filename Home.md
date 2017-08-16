@@ -18,4 +18,4 @@ The prototypical ecorification of a Java project consists out of the following s
 * Encapsulating the fields of the original classes before removing them and their access methods from the origin classes to replace them by their Ecore counterparts.
 * Moving the original Ecore factories and generating custom factories in their original place.
 
-<img alt="Diagram of the Ecorification Workflow" src="https://www.lucidchart.com/publicSegments/view/957f419a-d91f-4f48-9181-ce5b111dc8d7/image.png" width="750">
+<img alt="Diagram of the Ecorification Workflow" src="https://www.lucidchart.com/publicSegments/view/957f419a-d91f-4f48-9181-ce5b111dc8d7/image.png" width="650">
