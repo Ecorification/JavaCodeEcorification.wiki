@@ -2,13 +2,13 @@ _The Ecorification of Java code was originally developed as a part of a bachelor
 
 ## Ecorification of Java Code
 
-This is a proof of concept for the automatic integration of Ecore functionality into Java code. The resulting code can be used exactly as before, but it also uses the modeling infrastructure and implements all interfaces for Ecore-based tooling. To achieve this, the original Java code will be interlaced with the generated model code of an Ecore metamodel that was automatically extracted from the original Java code (see [0. Concept](https://github.com/tsaglam/JavaCodeEcorification/wiki/0.-Concept)).
+This project is a proof of concept for the automatic integration of Ecore functionality into Java code. The resulting code can be used exactly as before, but it also uses the modeling infrastructure and implements all interfaces for Ecore-based tooling. To achieve this, the original Java code will be interlaced with the generated model code of an Ecore metamodel that was automatically extracted from the original Java code (see [0. Concept](https://github.com/tsaglam/JavaCodeEcorification/wiki/0.-Concept)).
 For the extraction of Ecore metamodels from Java code, an automated approach was developed (see the [EcoreMetamodelExtraction project](https://github.com/tsaglam/EcoreMetamodelExtraction) and its [wiki](https://github.com/tsaglam/EcoreMetamodelExtraction/wiki)).
 
-### Prototypical Implementation
-**IMPORTANT: This first implementation is prototypical and is opposed to the Ecore metamodel extraction limited to the ecorification of few selected features.** 
+**IMPORTANT: This first implementation is prototypical and is opposed to the Ecore metamodel extraction currently limited to the ecorification of few selected features.** 
 
-The prototypical ecorification of a Java project consists out of the following steps:
+### Ecorification Process
+The Ecorification process currently consists out of the following steps:
 
 * Extracting an Ecore metamodel from the project (see [EcoreMetamodelExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction)).
 * Generating a GenModel for the Ecore metamodel using it to generate the model code (see [1. Ecore Model CodeGen](https://github.com/tsaglam/JavaCodeEcorification/wiki/1.-Ecore-Model-CodeGen)).
@@ -17,5 +17,7 @@ The prototypical ecorification of a Java project consists out of the following s
 * Editing the inheritance of the original classes (see [3. Inheritance Manipulation](https://github.com/tsaglam/JavaCodeEcorification/wiki/3.-Inheritance-Manipulation)).
 * Encapsulating the fields of the original classes before removing them and their access methods from the origin classes to replace them by their Ecore counterparts.
 * Moving the original Ecore factories and generating custom factories in their original place.
+
+These steps are visualized in the following diagram:
 
 <img alt="Diagram of the Ecorification Workflow" src="https://www.lucidchart.com/publicSegments/view/957f419a-d91f-4f48-9181-ce5b111dc8d7/image.png" width="650">
