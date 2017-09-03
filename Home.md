@@ -15,7 +15,7 @@ The Ecorification process currently consists out of the following steps:
 * Renaming the original Ecore factories and generating custom factories in their original place (see [2. Custom Ecore Factories](https://github.com/tsaglam/JavaCodeEcorification/wiki/2.-Custom-Ecore-Factories)).
 * Generating the wrapper classes and adding the necessary Xtend dependencies (see [3. Wrapper Generation](https://github.com/tsaglam/JavaCodeEcorification/wiki/3.-Wrapper-Generation))
 * Adapting the Ecore code to use the original Java types instead of the Ecore types (see [4. Ecore Code Adaption](https://github.com/tsaglam/JavaCodeEcorification/wiki/4.-Ecore-Code-Adaption)).
-* Editing the inheritance of the original classes (see [5. Inheritance Manipulation](https://github.com/tsaglam/JavaCodeEcorification/wiki/5.-Inheritance-Manipulation)).
+* Editing the realization and specialization relations of the original classes (see [5. Super Relation Adaption](https://github.com/tsaglam/JavaCodeEcorification/wiki/5.-Inheritance-Manipulation)).
 * Encapsulating the fields of the original classes before removing them and their access methods from the origin classes to replace them by their Ecore counterparts.
 
 These steps are visualized in the following diagram:
